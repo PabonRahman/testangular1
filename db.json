@@ -1,0 +1,22 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Saiful",
+      "email": "saiful@gmail.com",
+      "phone": "1234567890"
+    },
+    {
+      "name": "Pabon Rahman",
+      "email": "pabon123@gmail.com",
+      "phone": "1234567890",
+      "id": "1b56"
+    },
+    {
+      "name": "Sakib al hasan",
+      "email": "sakib@gmail.com",
+      "phone": "01580296970",
+      "id": "332d"
+    }
+  ]
+}
